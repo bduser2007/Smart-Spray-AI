@@ -1,0 +1,8 @@
+Dasboard-
+Should show current temperature, time, humidity/moisture
+Current Status
+Map of land(fake)
+Warnings or Alerts 
+Rover Battery 
+Rover Health 
+Water Tank capacity
